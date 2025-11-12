@@ -64,6 +64,7 @@ python Stage_1_Prompt_Chaining_to_Break_Down_A_Complex_Task.ipynb
 
 Open the notebook directly in Google Colab:
 [![Open In Colab](https://colab.research.google.com/drive/1haV-VR48FIRMjUOvM75ftphrVPziwr96?usp=sharing)]
+https://colab.research.google.com/drive/1haV-VR48FIRMjUOvM75ftphrVPziwr96?usp=sharing 
 
 ## 💻 Usage
 
